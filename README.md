@@ -119,9 +119,9 @@ Retorna uma lista de dados de áudio.
 
 ## Autores
 
-  * [Sergio Augusto Coelho Bezerra](sergio.bezerra@ifam.edu.br) - Professor Orientador
-    [Fani Tamires de Souza Batista](https://github.com/fanitsouza) - Aluno Desenvolvedor 
-    [Sannyer Cadoso Carvalho Nery](https://github.com/Sannyer3232) - Aluno Desenvolvedor
+   * [Sergio Augusto Coelho Bezerra](sergio.bezerra@ifam.edu.br) - Professor Orientador
+   * [Fani Tamires de Souza Batista](https://github.com/fanitsouza) - Aluno Desenvolvedor 
+   * [Sannyer Cadoso Carvalho Nery](https://github.com/Sannyer3232) - Aluno Desenvolvedor
     
 
 -----
